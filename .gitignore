@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+node_modules_failed_install*/
+
+# Build output
+dist/
+build/
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test coverage and caches
+coverage/
+.cache/
+.vite/
+
+# Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
